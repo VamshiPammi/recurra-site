@@ -20,3 +20,10 @@ footer { margin-top:48px; color:var(--muted); font-size:13px; border-top:1px sol
 .btn { display:inline-block; background:var(--accent); color:#fff !important; padding:12px 20px; border-radius:12px; text-decoration:none; font-weight:600; }
 .store-badge { margin:20px 0 8px; }
 .store-badge img { display:block; margin-left:-14px; height:64px; width:auto; }
+ol { padding-left:22px; }
+ol li { margin:4px 0; }
+.cta { border-color:var(--accent); }
+.cta .store-badge { margin:8px 0 0; }
+header { flex-wrap:wrap; row-gap:8px; }
+nav a { white-space:nowrap; }
+@media (max-width:480px) { nav a { margin-left:12px; } h1 { font-size:28px; } }

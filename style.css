@@ -18,3 +18,5 @@ a { color:var(--accent); }
 ul { padding-left:20px; }
 footer { margin-top:48px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); padding-top:16px; }
 .btn { display:inline-block; background:var(--accent); color:#fff !important; padding:12px 20px; border-radius:12px; text-decoration:none; font-weight:600; }
+.store-badge { margin:20px 0 8px; }
+.store-badge img { display:block; margin-left:-14px; height:64px; width:auto; }
